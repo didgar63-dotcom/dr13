@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#0ea5a4" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="400" rx="24" fill="#f8fafc" />
+  <g transform="translate(60,40)">
+    <g>
+      <circle cx="120" cy="120" r="80" fill="url(#g1)">
+        <animate attributeName="r" values="78;82;78" dur="6s" repeatCount="indefinite" />
+      </circle>
+      <rect x="220" y="40" width="340" height="220" rx="12" fill="#ffffff" stroke="#e6eef0" />
+      <g transform="translate(250,70)">
+        <rect x="0" y="0" width="240" height="18" rx="8" fill="#e6f9f8" />
+        <rect x="0" y="36" width="180" height="14" rx="6" fill="#f1fbfb" />
+        <rect x="0" y="68" width="120" height="14" rx="6" fill="#f8fbfb" />
+      </g>
+    </g>
+    <g transform="translate(620,70)">
+      <path d="M0 120 Q40 10 80 120 T160 120" stroke="#0ea5a4" stroke-width="3" fill="none">
+        <animate attributeName="d" dur="7s" repeatCount="indefinite" values="M0 120 Q40 10 80 120 T160 120; M0 120 Q40 40 80 120 T160 120; M0 120 Q40 10 80 120 T160 120" />
+      </path>
+    </g>
+  </g>
+</svg>
